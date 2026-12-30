@@ -1,0 +1,62 @@
+---
+layout: default
+title: Робукс Апгрейдер
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title }}</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <style>
+    body {
+      background-color: #f8f9fa;
+    }
+    .btn-primary {
+      background-color: #007bff;
+      border-color: #007bff;
+    }
+    .btn-primary:hover {
+      background-color: #0056b3;
+      border-color: #004085;
+    }
+    .section {
+      margin-bottom: 50px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container mt-5">
+    <h1>Апгрейд робуксов</h1>
+    <p>Покупайте геймпасы и выигрывайте эксклюзивные робуксы!</p>
+
+    <div class="section">
+      <h2>Покупка геймпасов</h2>
+      <p>Выберите и приобретайте геймпасы с различными преимуществами!</p>
+      <ul>
+        <li>Базовый геймпас - 100 робуксов</li>
+        <li>Премиальный геймпас - 500 робуксов</li>
+        <li>Эксклюзивный геймпас - 1000 робуксов</li>
+      </ul>
+      <a href="/exchange/" class="btn btn-primary">Обменять робуксы</a>
+    </div>
+
+    <div class="section">
+      <h2>Обмен робуксов</h2>
+      <p>Обменивайте свои робуксы на эксклюзивные модели!</p>
+      <form action="/exchange/" method="post">
+        <label for="robux-count">Количество робуксов:</label>
+        <input type="number" id="robux-count" name="robux-count" required>
+        <label for="robux-to-exchange">Выберите робукс для обмена:</label>
+        <select id="robux-to-exchange" name="robux-to-exchange" required>
+          <option value="rare">Редкий робукс</option>
+          <option value="exclusive">Эксклюзивный робукс</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Обменять</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
